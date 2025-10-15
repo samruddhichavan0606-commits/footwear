@@ -1,0 +1,94 @@
+<h1 class="text-center display-5">Add Product Details</h1>
+<div
+    style="background:#e3f2fd; display:flex; justify-content:center; align-items:center; height:100vh; font-family:Poppins, sans-serif;">
+    <div style="background:#fff; padding:40px; border-radius:15px; box-shadow:0 4px 12px rgba(0,0,0,0.1); width:320px;">
+        <h2 style="color:#0d47a1; text-align:center;">Add Products </h2>
+
+
+        <form #refForm="ngForm" class="row g-3" (ngSubmit)="submitdata()">
+
+            <div class="col-12">
+                <label for="productname" class="form-label">Product Name</label>
+                <input type="text" class="form-control" id="productname" name="productname" #nm="ngModel" required
+                    pattern="^[a-zA-Z]+$" [(ngModel)]="pro.productname">
+                <div *ngIf="!price.valid" style="color: red;">
+                    <div *ngIf="nm.errors?.['required']">
+                        Name can not be blank
+                    </div>
+                    <div *ngIf="nm.errors?.['required']">
+                        Name can contain only alphbets
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <label for="price" class="form-label">Price</label>
+                <input type="number" class="form-control" id="price" name="price" #price="ngModel" required
+                    [(ngModel)]="pro.price">
+                <div *ngIf="!price.valid" style="color: red;">
+                    <div *ngIf="price.errors?.['required']">
+                        Price can not be blank
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-12">
+                <label for="description" class="form-label">Description</label>
+                <input type="text" id="description" class="form-label" rows="3" placeholder="Enter Description"
+                    name="description" #description="ngModel" required [(ngModel)]="pro.description">
+                <div *ngIf="!description.valid" style="color: red;">
+                    <div *ngIf="description.errors?.['required']">
+                        Description can not be blank
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12">
+                <label for="imgurl" class="form-label">Image Url</label>
+                <input type="text" class="form-label" id="imgurl" placeholder="Paste imageUrl" name="imgurl"
+                    #imgurl="ngModel" required [(ngModel)]="pro.imgurl">
+                <div *ngIf="!imgurl.valid" style="color: red;">
+                    <div *ngIf="imgurl.errors?.['required']">
+                        Image URL can not be blank
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-12">
+                <button type="submit" [disabled]="!refForm.valid" class="add-product-btn"
+                    style="width:100%; background:#0d47a1; color:#fff; border:none; padding:10px; border-radius:8px; cursor:pointer;">Add
+                    Product</button>
+
+            </div>
+
+        </form>
+    </div>
+</div>
+
+  <table class="table">
+    <thead>
+        <tr>
+            <th scope="col">Product Id</th>
+            <th scope="col">Product Name</th>
+            <th scope="col">Price</th>
+            <th scope="col">Description</th>
+            <th scope="col">Imgurl</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let p of parr">
+            <td>{{p.productid}}</td>
+            <td>{{p.productname}}</td>
+            <td>{{p.price}}</td>
+            <td>{{p.description}}</td>
+            <td>{{p.imgurl}}</td>
+            <td>
+                <a class="btn btn-danger" (click)="delproduct(p.productid)">Delete</a>
+                <a class="btn btn-primary" (click)="updateproduct(p.productid)">Edit</a>
+            </td>
+        </tr>
+    </tbody>
+</table>

@@ -1,0 +1,88 @@
+/* Container/Page Background Styling (similar to the image) */
+body {
+    background-color: #0d47a1;
+    /* Light gray background */
+    font-family: Arial, sans-serif;
+    /* Clean, standard font */
+}
+
+/* Form Area (if you wrap the form in a card/container) */
+.add-product-container {
+    padding: 20px;
+    background-color: #e3f2fd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    /* Very light shadow */
+    max-width: 500px;
+    /* Adjust width as needed */
+    margin: 30px auto;
+    /* Center the form on the page */
+}
+
+/* Heading Style */
+h2 {
+    color: #0d47a1;
+    font-size: 24px;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+/* Label Style (Simple and clear) */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    /* Slightly bold for clarity */
+    color: #495057;
+    margin-top: 15px;
+    /* Spacing between fields */
+}
+
+/* Input Fields and Textarea Style (Matching the clean, bordered look in the image) */
+input[type="text"],
+input[type="number"],
+input[type="url"],
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    /* Space below the input field */
+    border: 1px solid #ced4da;
+    /* Light gray border */
+    border-radius: 4px;
+    /* Slightly rounded corners */
+    box-sizing: border-box;
+    /* Include padding and border in the element's total width and height */
+    font-size: 16px;
+}
+
+/* Focus State for Inputs (Subtle focus highlight) */
+input:focus,
+textarea:focus {
+    border-color: #007bff;
+    /* A standard blue focus color */
+    box-shadow: 0 0 0 0.1rem rgba(0, 123, 255, 0.25);
+    outline: none;
+    /* Remove default browser outline */
+}
+
+/* Button Style (Matching the dark button in the image) */
+.add-product-btn {
+    display: inline-block;
+    background-color: #0d47a1;
+    /* Darker color like the button in the image */
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+.add-product-btn:hover {
+    background-color: #495057;
+    /* Slightly lighter on hover */
+}

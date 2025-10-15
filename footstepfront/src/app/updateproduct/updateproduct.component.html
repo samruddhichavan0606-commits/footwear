@@ -1,0 +1,46 @@
+<div
+    style="background:#e3f2fd; display:flex; justify-content:center; align-items:center; height:100vh; font-family:Poppins, sans-serif;">
+    <div style="background:#fff; padding:40px; border-radius:15px; box-shadow:0 4px 12px rgba(0,0,0,0.1); width:320px;">
+        <h2 style="color:#0d47a1; text-align:center;">Add Products </h2>
+
+
+        <form (ngSubmit)="submitdata()">
+
+            <div class="col-12">
+                <label for="productname" class="form-label">Product Id</label>
+                <input type="text" class="form-control" id="productid" name="productid" [(ngModel)]="pro.productid">
+            </div>
+
+            <div class="col-12">
+                <label for="productname" class="form-label">Product Name</label>
+                <input type="text" class="form-control" id="productname" name="productname"
+                    [(ngModel)]="pro.productname">
+            </div>
+
+            <div class="col-md-6">
+                <label for="price" class="form-label">Price</label>
+                <input type="number" class="form-control" id="price" name="price" [(ngModel)]="pro.price">
+            </div>
+
+            <div class="col-12">
+                <label for="description" class="form-label">Description</label>
+                <input type="text" id="description" class="form-control" rows="3" placeholder="Enter Description"
+                    name="description" [(ngModel)]="pro.description">
+            </div>
+
+            <div class="col-12">
+                <label for="imgurl" class="form-label">Image Url</label>
+                <input type="text" class="form-label" id="imgurl" placeholder="Paste imageUrl" name="imgurl"
+                    [(ngModel)]="pro.imgurl">
+            </div>
+
+
+            <div class="col-12">
+                <button type="submit"
+                    style="width:100%; background:#0d47a1; color:#fff; border:none; padding:10px; border-radius:8px; cursor:pointer;">Upadate
+                    Product</button>
+            </div>
+
+        </form>
+    </div>
+</div>

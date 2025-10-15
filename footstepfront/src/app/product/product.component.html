@@ -1,0 +1,18 @@
+<a class="btn btn-primary" (click)="showproducts('sneaker')">Sneakers</a>
+<a class="btn btn-primary" (click)="showproducts('formals')">Formals</a>
+<a class="btn btn-primary" (click)="showproducts('sandal')">Sandals</a>
+<a class="btn btn-primary" (click)="showproducts('boot')">Boots</a>
+<div class="row justify-content-evenly">
+
+    <div *ngFor="let sneakers of parr" class="card" style="width: 18rem;">
+        <img src="{{sneakers.imgurl}}" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">{{sneakers.productname}}</h5>
+            <h6 class="card-title">{{sneakers.price}}</h6>
+            <p class="card-text">{{sneakers.description}}</p>
+
+            <a *ngIf="semailid!=null" class="btn btn-primary" (click)="viewpro(sneakers.productname)">Add to Cart</a>
+
+        </div>
+    </div>
+</div>

@@ -1,0 +1,12 @@
+.card-title {
+    font-weight: bold;
+}
+
+.card-text {
+    font-size: 0.95rem;
+    color: #333;
+}
+
+.pagination .page-link {
+    color: #000;
+}

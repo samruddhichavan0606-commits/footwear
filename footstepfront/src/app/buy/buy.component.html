@@ -1,0 +1,27 @@
+<div
+  style="background:#e3f2fd; display:flex; justify-content:center; align-items:center; height:100vh; font-family:Poppins, sans-serif;">
+  <div style="background:#fff; padding:40px; border-radius:15px; box-shadow:0 4px 12px rgba(0,0,0,0.1); width:320px;">
+    <h2 style="color:#0d47a1; text-align:center;">Buy</h2>
+
+    <form (ngSubmit)="submitdata()">
+      <label class="form-label">Product Name</label>
+      <input type="text" class="form-control" [(ngModel)]="productname" name="productname" readonly>
+
+      <div class="mt-3">
+        <label class="form-label">Size</label>
+        <input type="number" class="form-control" [(ngModel)]="bdm.size" name="size" required>
+      </div>
+
+      <div class="mt-3">
+        <label class="form-label">Quantity</label>
+        <input type="number" class="form-control" [(ngModel)]="bdm.quantity" name="quantity" required>
+      </div>
+
+      <button
+        type="submit"
+        style="width:100%; margin-top:20px; background:#0d47a1; color:#fff; border:none; padding:10px; border-radius:8px; cursor:pointer;">
+        Add to Cart
+      </button>
+    </form>
+  </div>
+</div>

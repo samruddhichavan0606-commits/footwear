@@ -1,0 +1,81 @@
+/*
+  Styles for the Navbar Component (navbar.component.css)
+*/
+
+/* 1. Main Navbar Container */
+.navbar {
+    /* Ensure the navbar background is white as seen in the image */
+    background-color: #1a0c73;
+    /* Add subtle bottom border to separate it from the content */
+    border-bottom: 1px solid #e0e0e0;
+    /* Increase padding for a slightly taller, more spacious feel */
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+}
+
+/* 2. Brand/Logo Style */
+.navbar-brand {
+    /* Set a distinct color for the brand name "FootStep" */
+    color: #343a40 !important;
+    font-weight: 700;
+    /* Make it bold */
+    font-size: 1.5rem;
+    /* Slightly larger size */
+}
+
+/* 3. Navigation Links (Home, Sneakers, Formal, etc.) */
+/* The main list container */
+.navbar-nav {
+    /* Push the links to the right, away from the logo */
+    margin-left: 2rem;
+}
+
+/* Individual links */
+.nav-link {
+    /* Dark color for standard text */
+    color: #555555 !important;
+    font-weight: 500;
+    /* Add more horizontal space between links */
+    margin-right: 1.5rem;
+    padding: 0.5rem 0;
+    /* Adjust vertical padding */
+}
+
+/* Link Hover and Focus State */
+.nav-link:hover,
+.nav-link:focus {
+    /* A subtle color change on hover */
+    color: #007bff !important;
+}
+
+/* Style for the active link (if applicable) */
+/* Assuming the 'active' class is used on the current page link */
+.nav-link.active {
+    color: #007bff !important;
+    font-weight: 600;
+    /* Optional: A subtle bottom line to indicate active page */
+}
+
+/* 4. Search Form (d-flex) */
+.d-flex {
+    /* Use flex properties to align the search bar and login button */
+    align-items: center;
+    /* Push the whole group to the far right */
+    margin-left: auto;
+}
+
+/* Style the Search Input */
+.form-control {
+    /* Make the search bar slightly smaller or more compact */
+    height: 38px;
+    font-size: 0.9rem;
+    margin-right: 0.5rem;
+    /* Space between input and Login button */
+}
+
+/* Style the Login Button (assuming it uses btn-primary or similar) */
+.btn-primary {
+    /* Match the blue color from the hero section, if needed, otherwise rely on Bootstrap's default blue */
+    background-color: #007bff;
+    border-color: #007bff;
+}

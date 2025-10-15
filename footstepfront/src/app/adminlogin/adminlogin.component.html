@@ -1,0 +1,36 @@
+<div
+    style="background:#e3f2fd; display:flex; justify-content:center; align-items:center; height:100vh; font-family:Poppins, sans-serif;">
+    <div style="background:#fff; padding:40px; border-radius:15px; box-shadow:0 4px 12px rgba(0,0,0,0.1); width:320px;">
+        <h2 style="color:#0d47a1; text-align:center;">Admin Login</h2>
+
+        <form #refForm="ngForm" class="row g-3" (ngSubmit)="submitdata()">
+            <div class="col-md-12">
+                <label for="inputEmail4" class="form-label">Email</label>
+                <input type="email" class="form-control" id="inputEmail4" name="em" #em="ngModel" required
+                    [(ngModel)]="adm.emailid">
+                <div *ngIf="!em.valid" style="color: red;">
+                    <div *ngIf="em.errors?.['required']">
+                        Email can not be blank
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <label for="inputPassword4" class="form-label">Password</label>
+                <input type="password" class="form-control" id="inputPassword4" name="pass" #pass="ngModel" required
+                    [(ngModel)]="adm.password">
+                <div *ngIf="!pass.valid" style="color: red;">
+                    <div *ngIf="pass.errors?.['required']">
+                        Password can not be blank
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12">
+                <button type="submit" [disabled]="!refForm.valid"
+                    style="width:100%; background:#0d47a1; color:#fff; border:none; padding:10px; border-radius:8px; cursor:pointer;">
+                    Login
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
